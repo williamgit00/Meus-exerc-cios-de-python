@@ -20,11 +20,3 @@ Durante a resolução dos exercícios, coloco em prática:
 ---
 
 ---
-
-## 🚀 Como Rodar os Exercícios Localmente
-
-Se quiser baixar e rodar qualquer exercício na sua máquina:
-
-1. **Clone o repositório:**
-   ```bash
-   git clone [https://github.com/SEU_USUARIO/meus-exercicios-python.git](https://github.com/SEU_USUARIO/meus-exercicios-python.git)
