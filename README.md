@@ -1,4 +1,4 @@
-# 🐍 Meus Exercícios de Python
+# 🐍 Python: Lógica de Programação e POO
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge" />
@@ -15,8 +15,6 @@ Durante a resolução dos exercícios, coloco em prática:
 * **Estruturas de Controle:** Condicionais (`if/else`) e repetições (`for`/`while`).
 * **Estruturas de Dados:** Listas, tuplas, dicionários e conjuntos.
 * **Paradigma de Programação:** Funções, modularização e Programação Orientada a Objetos (POO).
-* **Bancos de Dados:** Integração de lógica com consultas SQL.
-
 ---
 
 ---
