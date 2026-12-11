@@ -9,14 +9,29 @@ class Email:
     def mark_as_read(self):
         self.read = True
 
+    def display_full_email(self):
+        self.mark_as_read()
+        print(f"\n{' Email ':-^29}")
+
 class User:
     def __init__(self, name):
         self.name = name
-        self.inbox = []
+        self.inbox = Inbox()
 
     def send_email(self, receiver, subject, body):
         email = Email(sender=self, receiver=receiver, subject=subject, body=body)
+        receiver.inbox.receive_email(email)
 
 class Inbox:
     def __init__(self):
         self.emails = []
+
+    def receive_email(self, email):
+        self.emails.append(email)
+
+tory = User('Tory')
+ramy = User('Ramy')
+
+tory.send_email(ramy, 'Hello', 'Hi Ramy, just saying hello!')
+
+ramy.inbox.emails[0].display_full_email()
